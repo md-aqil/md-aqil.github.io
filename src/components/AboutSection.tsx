@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { Brain, Eye, Target, Users, Lightbulb, TrendingUp, Code, Palette, GitBranch } from 'lucide-react';
+import { Brain, Eye, Target, Users, Lightbulb, TrendingUp, Code, Palette, GitBranch, Zap } from 'lucide-react';
 import { Badge } from './ui/badge';
 import { gsap } from 'gsap';
 
