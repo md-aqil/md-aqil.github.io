@@ -89,8 +89,7 @@ const ContactSection = () => {
           </h2>
           
           <p className="text-xl text-muted-foreground mb-16 max-w-2xl mx-auto font-medium leading-relaxed">
-            I'm currently accepting select projects for 2026. 
-            If you have a vision that needs a psychological edge, let's talk.
+            I'm accepting select remote projects and contract roles for 2027. Start with a focused UX audit, or bring me your dashboard, onboarding or payment flow that needs a psychological edge.
           </p>
 
           {/* Main CTA Buttons */}
@@ -102,7 +101,7 @@ const ContactSection = () => {
               onClick={() => window.open('https://wa.me/917210562014', '_blank')}
             >
               <Calendar className="w-6 h-6 mr-3" />
-              Book Discovery Call
+              Book a Product Design Audit
               <ArrowRight className="w-5 h-5 ml-3 group-hover:translate-x-1 transition-transform" />
             </Button>
             

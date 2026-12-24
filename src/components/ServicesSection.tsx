@@ -11,33 +11,33 @@ gsap.registerPlugin(ScrollTrigger);
 const services = [
   {
     icon: Brain,
-    title: "Behavior-Based UX Strategy",
-    description: "Deep user research combined with psychological principles to create strategies that convert.",
-    features: ["User Journey Mapping", "Behavioral Analysis", "Conversion Optimization", "A/B Testing Strategy"],
+    title: "UX & Conversion Audit",
+    description: "Find where SaaS/FinTech users drop off, why, and what to fix first. Prioritised, psychology-backed fix list.",
+    features: ["Single-Flow Audit", "Full Product Audit", "Audit + Redesign Sprint", "Annotated Screenshots"],
     tier: "Growth",
     gradient: "from-blue-500 to-purple-600"
   },
   {
     icon: Palette,
-    title: "Web/App UI Design",
-    description: "Beautiful, functional interfaces that balance aesthetics with usability and psychology.",
-    features: ["Mobile-First Design", "Design Systems", "Interactive Prototypes", "Accessibility Focus"],
+    title: "SaaS Dashboard Design + React",
+    description: "Complex dashboards made scannable and decisive, designed in Figma and built in React, TypeScript and Tailwind.",
+    features: ["Core Screens", "Full Dashboard Flows", "Design + React Build", "Clickable Prototype"],
     tier: "Scale",
     gradient: "from-purple-500 to-pink-600"
   },
   {
     icon: TrendingUp,
-    title: "Conversion-Focused Redesigns",
-    description: "Transform underperforming interfaces into conversion machines using proven psychology.",
-    features: ["Conversion Audits", "Psychology Implementation", "Performance Metrics", "ROI Tracking"],
+    title: "FinTech Onboarding & Payment Flows",
+    description: "High-trust KYC, onboarding and payment experiences that reduce hesitation at the moment of money.",
+    features: ["KYC Flows", "Payment UX", "Trust Signals", "Activation"],
     tier: "Growth",
     gradient: "from-green-500 to-teal-600"
   },
   {
     icon: Code,
-    title: "Development & Implementation",
-    description: "Bring designs to life with clean, performant code in Webflow, Framer, or custom development.",
-    features: ["Responsive Development", "Performance Optimization", "CMS Integration", "SEO Optimization"],
+    title: "Design System in Code",
+    description: "Tokens and components in React, TypeScript and Tailwind, so design and production never drift apart.",
+    features: ["Design Tokens", "React Components", "Tailwind Theming", "AI-Native Workflow"],
     tier: "Scale",
     gradient: "from-orange-500 to-red-600"
   }

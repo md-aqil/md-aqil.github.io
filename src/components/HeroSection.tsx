@@ -205,6 +205,16 @@ const HeroSection = () => {
           </Button>
         </div>
 
+        <div className="flex flex-wrap justify-center gap-3 mt-10 text-sm">
+          {["UX & Conversion Audit", "SaaS Dashboard Design + React", "Design System in Code", "FinTech Onboarding & Payments"].map((offer) => (
+            <span key={offer} className="px-4 py-2 rounded-full border border-primary/30 bg-primary/5 text-foreground font-semibold">{offer}</span>
+          ))}
+        </div>
+        <p className="mt-6 text-sm text-muted-foreground">
+          Built work: <a className="underline decoration-primary/50 underline-offset-4 hover:text-foreground" href="https://vibeship.in" target="_blank" rel="noopener noreferrer">vibeship.in</a>
+          {" · "}Code: <a className="underline decoration-primary/50 underline-offset-4 hover:text-foreground" href="https://github.com/md-aqil" target="_blank" rel="noopener noreferrer">github.com/md-aqil</a>
+        </p>
+
         {/* Stats or social proof */}
         <div className="flex flex-wrap justify-center gap-8 mt-16 text-sm text-muted-foreground">
           <div className="text-center">
